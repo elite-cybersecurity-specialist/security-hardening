@@ -723,8 +723,6 @@ To discuss a defensive hardening engagement, provide a **high-level, non-sensiti
   </a>
 </p>
 
-**Email:** [Yuhisern@protonmail.com](mailto:Yuhisern@protonmail.com)  
-**WhatsApp:** [+60 17-279 1717](https://wa.me/60172791717)  
 **GitHub:** [elite-cybersecurity-specialist](https://github.com/elite-cybersecurity-specialist)  
 **LinkedIn — ECS Company:** [Elite Cybersecurity Specialist](https://www.linkedin.com/company/elite-cybersecurity-specialist/)  
 **LinkedIn — Engineer:** [Yuhisern Navaratnam](https://www.linkedin.com/in/yuhisern)  
