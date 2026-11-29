@@ -1,14 +1,10 @@
-<p align="center">
-  <img src="5-system-hardening.png" alt="Elite Cybersecurity Specialist — Defensive System Hardening across websites, mobile phones, servers, networks, Wi-Fi, CCTV, endpoints, cloud, applications, databases, APIs, IoT, operating systems and virtualisation" width="100%" />
-</p>
-
 <h1 align="center">DEFENSIVE SYSTEM HARDENING</h1>
 
 <p align="center"><strong>STRENGTHEN YOUR SYSTEMS. REDUCE RISKS. STAY AHEAD.</strong></p>
 
 <p align="center"><strong>ELITE CYBERSECURITY SPECIALIST · MALAYSIA</strong></p>
 
-<p align="center"><strong>ASSESS → HARDEN → VALIDATE → MONITOR → MAINTAIN</strong></p>
+<p align="center"><strong>DISCOVER → MINIMIZE → RESTRICT → ISOLATE → PROTECT → MONITOR → VERIFY → MAINTAIN</strong></p>
 
 <p align="center">Business Registration: <strong>202403184091 (MA0319303-P)</strong></p>
 
@@ -40,7 +36,7 @@
   &nbsp;·&nbsp;
   <a href="#defense-of-the-complete-environment"><strong>OUR ARCHITECTURE</strong></a>
   &nbsp;·&nbsp;
-  <a href="#our-five-stage-hardening-method"><strong>OUR METHOD</strong></a>
+  <a href="#ecs-eight-step-defensive-hardening-method"><strong>OUR METHOD</strong></a>
   &nbsp;·&nbsp;
   <a href="#security-validation-and-acceptance"><strong>VERIFICATION</strong></a>
   &nbsp;·&nbsp;
@@ -52,6 +48,8 @@
 ## Contents
 
 - [About ECS Defensive System Hardening](#about-ecs-defensive-system-hardening)
+- [ECS Eight-Step Defensive Hardening Method](#ecs-eight-step-defensive-hardening-method)
+- [A/B/C Verification Standard](#abc-verification-standard)
 - [Executive Security Positioning](#executive-security-positioning)
 - [Why Hardening Matters](#why-hardening-matters)
 - [Defense of the Complete Environment](#defense-of-the-complete-environment)
@@ -66,7 +64,6 @@
 - [Cloud and Virtualisation Hardening](#cloud-and-virtualisation-hardening)
 - [Application, Database and API Hardening](#application-database-and-api-hardening)
 - [Specialized Security Architecture for High-Sensitivity Environments](#specialized-security-architecture-for-high-sensitivity-environments)
-- [Our Five-Stage Hardening Method](#our-five-stage-hardening-method)
 - [Engineering Depth: Evidence, Control Ownership and Resilience](#engineering-depth-evidence-control-ownership-and-resilience)
 - [Security Validation and Acceptance](#security-validation-and-acceptance)
 - [Monitoring, Maintenance and Recovery](#monitoring-maintenance-and-recovery)
@@ -88,7 +85,7 @@
 
 **ELITE CYBERSECURITY SPECIALIST (ECS)** provides defensive security-hardening services to organizations and individuals seeking to strengthen their digital environments, reduce unnecessary exposure, and improve the reliability of security controls.
 
-Our scope spans **websites, mobile phones, servers, networks, Wi-Fi, CCTV, endpoints, cloud systems, applications, databases, APIs, IoT devices, operating systems and virtualisation environments**.
+Our scope spans **Windows and Linux workstations and servers, supported mobile devices, networks, Wi-Fi, routers, switches, firewalls, CCTV, IoT devices, websites, APIs, applications, databases, cloud, virtualisation and containers**. Firmware, hardware and management-interface protection are assessed where applicable to the exact platform and version.
 
 This is a **professional service portfolio**, not a downloadable one-click hardening script. Every engagement must be scoped for the actual platform, the business processes it supports, and the threats that matter to the owner.
 
@@ -105,6 +102,125 @@ This is a **professional service portfolio**, not a downloadable one-click harde
 
 > [!NOTE]
 > **SECURITY BY DESIGN AND BY VERIFICATION.** ECS distinguishes an existing platform safeguard from a newly configured control, and a documented objective from an outcome actually tested in a specific environment.
+
+---
+
+<a id="our-five-stage-hardening-method"></a>
+
+## ECS Eight-Step Defensive Hardening Method
+
+![ECS advanced defensive hardening across devices, servers, networks and cloud using an eight-step engineering method.](https://raw.githubusercontent.com/elite-cybersecurity-specialist/company-profile/main/assets/ecs-2026/slides/01-professional-services/01-elite-defence/ecs-eight-step-defensive-hardening.png)
+
+ECS engineers security around what each asset does, the services and dependencies that must remain available, who and what may access it, and which unnecessary capabilities can be removed. Protection is enforced, monitored and verified while maintaining a workable recovery and maintenance path.
+
+Applicable **CIS Level 2 and DISA STIG requirements** provide foundations, supplemented by role-specific engineering, architecture, testing and recovery measures. Control selection and claims follow the agreed scope, exact platform/version, applicable requirements and documented results.
+
+Before changes begin, agree ownership/authorisation, the business requirements, acceptance criteria, change permissions and appropriate backup/rollback arrangements. Then apply these operations to the scoped assets.
+
+| Operation | Engineering focus | Output |
+| --- | --- | --- |
+| **01 DISCOVER** | Identify assets, services, access paths and dependencies. | Asset and attack-surface register. |
+| **02 MINIMIZE** | Remove unnecessary capabilities after checking dependencies. | Reduced exposure and documented changes. |
+| **03 RESTRICT** | Limit identities, privileges, devices and communication paths. | Least-privilege and permitted-flow policies. |
+| **04 ISOLATE** | Separate systems according to their trust requirements. | Segmentation and management-access design. |
+| **05 PROTECT** | Apply supported platform, application and data protections. | Approved configuration and rollback arrangements. |
+| **06 MONITOR** | Establish useful event collection, alerts and drift checks. | Verified event collection and monitoring requirements. |
+| **07 VERIFY** | Test permitted and prohibited behaviour and business functions. | Reproducible positive/negative test evidence. |
+| **08 MAINTAIN** | Retest lifecycle changes and assign recovery ownership. | Maintenance, retest and restoration records. |
+
+<a id="illustrative-work-sequence"></a>
+
+**Engineering sequence:** DISCOVER → MINIMIZE → RESTRICT → ISOLATE → PROTECT → MONITOR → VERIFY → MAINTAIN.
+
+### 01 DISCOVER
+
+Identify assets, owners, versions, firmware, interfaces, services, ports, discovery advertisements, accounts, cloud connections and dependencies.
+
+- **Practical example:** Map a Linux server’s listeners and activation paths, alongside a CCTV recorder’s recording, administration and external-service dependencies.
+- **Expected evidence:** Asset/model/version records, approved owners, observed listeners, service and dependency inventories, and exposure observations from identified test locations.
+- **Output:** Asset and attack-surface register.
+
+### 02 MINIMIZE
+
+Remove or disable unnecessary services, software, sharing, discovery, remote-access features and other capabilities after checking business dependencies.
+
+- **Practical example:** Reduce unused Windows sharing and remote-access features, or unnecessary camera cloud/P2P functions, after checking required administration and recording workflows.
+- **Expected evidence:** Before/after state, dependency decisions, approved removals or restrictions, reduced reachable services and confirmation that required workloads still operate.
+- **Output:** Reduced exposure and documented changes.
+
+### 03 RESTRICT
+
+Limit authentication, administration, privileges and communications to approved identities, devices and network paths.
+
+- **Practical example:** Allow approved administrators through a designated management route; restrict database, API and device access to the required roles and callers.
+- **Expected evidence:** Identity/role assignments, permitted-flow rules and allow/deny observations from the relevant accounts and source locations, correlated with enforcement records.
+- **Output:** Least-privilege and permitted-flow policies.
+
+### 04 ISOLATE
+
+Separate management, endpoints, servers, databases, guests, CCTV/IoT and recovery systems according to their trust requirements.
+
+- **Practical example:** Separate guest Wi-Fi and CCTV from administration and server networks, then enforce and test the approved inter-zone traffic paths.
+- **Expected evidence:** Trust-zone and management-path design, actual firewall/ACL policy and successful permitted-flow tests alongside denied guest or lateral-access tests.
+- **Output:** Segmentation and management-access design.
+
+### 05 PROTECT
+
+Apply suitable boot, firmware, operating-system, application, data, credential and process protections supported by the platform.
+
+- **Practical example:** Review supported boot and firmware safeguards, protect privileged credentials and management interfaces, and configure workload-specific execution and data controls.
+- **Expected evidence:** Platform/version and capability records, applicable-control mapping, approved configuration, functional checks and accessible rollback or restoration arrangements.
+- **Output:** Approved configuration and rollback arrangements.
+
+### 06 MONITOR
+
+Establish useful security logging, alerting, integrity monitoring and configuration-drift checks.
+
+- **Practical example:** Generate an agreed test event and confirm that the intended source, collector and alert or review process receive the expected information.
+- **Expected evidence:** Identifiable test events, timestamps, collection results, agreed alerts, integrity/drift observations and named owners for review and response.
+- **Output:** Verified event collection and monitoring requirements.
+
+### 07 VERIFY
+
+Demonstrate that approved activities succeed and prohibited activities fail at the intended enforcement point. Confirm essential business functions still work.
+
+- **Practical example:** Confirm approved recording, administration, application and workload operations while selected guest, unprivileged or unauthorised paths are denied.
+- **Expected evidence:** Test preconditions, identity, source location, expected and observed results, affected enforcement point, relevant logs or counters and business-function outcomes.
+- **Output:** Reproducible positive/negative test evidence.
+
+### 08 MAINTAIN
+
+Retest after relevant updates, policy refreshes, restarts, redeployments, failover or restoration. Assign ownership for ongoing checks and recovery.
+
+- **Practical example:** Repeat relevant Windows tests after policy refresh, Linux tests after reboot, and container, network or CCTV checks after applicable deployment or recovery changes.
+- **Expected evidence:** Lifecycle event and version, repeated allow/deny and functional results, tested rollback or restore observations, limitations and maintenance/retest ownership.
+- **Output:** Maintenance, retest and restoration records.
+
+**HARDEN. TEST. VERIFY. IMPROVE.** The records connect the requirement, approved change, effective behaviour and continuing ownership for the actual environment.
+
+---
+
+## A/B/C Verification Standard
+
+Use the same three checks for material controls within the agreed scope. Keep the asset, platform/version, identity, network position, test date, expected outcome, observed result and evidence reference with the record.
+
+### A — POLICY SOURCE / PROVENANCE
+
+Identify the authoritative policy, configuration owner, applicable rule and effective configuration.
+
+Record the authoritative configuration source and owner, applicable rule/profile/version, relevant policy precedence and the effective configuration. Distinguish an inherited platform protection from an ECS change and identify who can authorise an exception.
+
+### B — ACTUAL ENFORCEMENT
+
+Test permitted and prohibited behaviour using the relevant identity and network location. Correlate results with logs, counters or other evidence.
+
+Run permitted and prohibited activities using the relevant identities and network locations. Identify where the decision is enforced and correlate the result with appropriate logs, rule counters or other observations. Confirm that required business functions remain available.
+
+### C — PERSISTENCE AND RECOVERY
+
+Repeat relevant tests after lifecycle changes and verify a working rollback or restoration path.
+
+Repeat relevant tests after updates, policy refreshes, restarts, redeployments, failover or restoration. Confirm a working rollback or restoration route and record recovery observations, limitations and responsibility for future checks.
 
 ---
 
@@ -233,7 +349,7 @@ The public ECS company profile describes a **High Security Laptop → High Secur
 
 ## Our 14 Hardening Areas
 
-Our official service artwork depicts **14 complementary hardening areas**. An engagement may include one area or multiple connected layers, depending on the customer's environment.
+ECS covers **14 complementary hardening areas**. An engagement may include one area or multiple connected layers, depending on the customer's environment.
 
 | # | Hardening area | Example engineering focus |
 |---:|---|---|
@@ -300,7 +416,7 @@ Servers and operating systems require platform-specific assessment. Production a
 
 - System inventory, supported versions, update trust and configuration provenance.
 - Administrative accounts, least privilege, secure SSH/remote access and service identities.
-- Unnecessary daemons, listening ports, local firewall policy and network services.
+- Services, listening sockets, activation paths, required dependencies, local firewall policy and unnecessary network exposure.
 - Filesystem access, system/kernel settings, service isolation and selected integrity controls.
 - Security logging, time synchronization, secure maintenance, backups and recovery.
 
@@ -316,11 +432,15 @@ The goal is to reduce unnecessary network reachability and protect management ac
 
 | Area | Example hardening objective |
 |---|---|
-| **Network infrastructure** | Restrict management planes, disable obsolete services and use supported secure protocols |
+| **Network infrastructure** | Harden routers and switches, restrict management planes, disable obsolete services and use supported secure protocols |
 | **Firewalls** | Review inbound/outbound policy, required flows and IPv4/IPv6 consistency |
 | **Segmentation** | Separate user, server, guest, management and sensitive device zones where justified |
 | **Wi-Fi** | Configure suitable WPA security, strong administrative access, guest isolation and updates |
 | **Observability** | Establish useful event records and review important configuration changes |
+
+**Discovery and reachability are checked separately.** Suppressing a discovery advertisement does not close the underlying service or prevent access to a known address. Review the announcements and test actual service reachability from the relevant identities and network locations.
+
+**Segmentation needs enforcement.** Trust zones are protected by approved firewall/ACL and management-access policies. Verify permitted flows and denied cross-zone paths, including relevant IPv4/IPv6 paths where applicable.
 
 **Validation example:** Test permitted traffic and selected prohibited paths from authorized test hosts; verify that recovery access remains available before making restrictive network changes.
 
@@ -333,7 +453,7 @@ CCTV systems and other connected devices often combine embedded operating system
 **Typical review and hardening areas**
 
 - Device inventory, model/firmware support, ownership and vendor update channels.
-- Replacement of defaults, role-separated credentials and restricted remote administration.
+- Replacement of defaults, role-separated credentials and restricted remote administration, including camera, recorder and other applicable management interfaces.
 - Separation from unrelated office/client networks and limitation of internet exposure.
 - Secure configuration of recorders, storage, video access and user permissions.
 - Tested recovery, maintenance planning and documentation of unsupported devices.
@@ -351,6 +471,7 @@ Endpoint security covers the laptops, desktops and computing environments throug
 **Typical review and hardening areas**
 
 - Supported firmware/boot protections and operating-system updates.
+- Platform-specific hardware interfaces and management access, with supported safeguards and recovery prerequisites recorded.
 - Standard-user versus privileged-administrator separation.
 - Device-control policy, filesystem access and selected process protections.
 - Endpoint firewall, approved security telemetry and application restrictions.
@@ -372,6 +493,7 @@ Cloud and virtualized systems create distinct control boundaries between custome
 - Publicly exposed storage, services and ingress/egress policy.
 - Virtual networks, inter-workload isolation, hypervisor and management-plane access.
 - Images, templates, snapshots, backup protection and approved deployment pipelines.
+- Container image provenance, runtime identities, privileged capabilities, host mounts, network policy, secrets and redeployment behaviour where containers are used.
 - Auditability, configuration drift, monitoring and recovery responsibilities.
 
 **Validation example:** Verify scoped permissions and denied access between selected roles or environments, and exercise approved restoration procedures without assuming that a cloud provider's controls replace the customer's responsibilities.
@@ -418,44 +540,6 @@ A security baseline that disables required services without a tested alternative
 
 ---
 
-## Our Five-Stage Hardening Method
-
-<p align="center"><strong>ASSESS → HARDEN → VALIDATE → MONITOR → MAINTAIN</strong></p>
-
-| Stage | Engineering activity | Intended outcome |
-|---|---|---|
-| **01 — ASSESS** | Confirm authorization and scope, inventory assets, identify risks, review the baseline and business dependencies | Agreed requirements, constraints and acceptance criteria |
-| **02 — HARDEN** | Design, approve and implement relevant controls with rollback and compatibility safeguards | A reviewable security configuration tied to actual risks |
-| **03 — VALIDATE** | Perform approved checks of positive/negative behavior, functional compatibility and relevant persistence | Evidence of what was enforced and what remains unresolved |
-| **04 — MONITOR** | Define useful logs, alerts, owners and configuration-drift review | Visibility into changes and important security signals |
-| **05 — MAINTAIN** | Update, reassess, retest changed controls and exercise the recovery process as agreed | Continued service reliability and an accountable maintenance path |
-
-**Supporting principle:** **HARDEN. TEST. VERIFY. IMPROVE.** A hardening action is not considered effective merely because a setting or script ran without errors.
-
-### Illustrative work sequence
-
-```text
-CUSTOMER AUTHORIZATION + THREAT MODEL
-                 ↓
-ASSET / SYSTEM INVENTORY + BASELINE
-                 ↓
-REQUIREMENTS + COMPATIBILITY REVIEW
-                 ↓
-CHANGE APPROVAL + BACKUP / ROLLBACK
-                 ↓
-CONTROLLED HARDENING IMPLEMENTATION
-                 ↓
-FUNCTIONAL + SECURITY VALIDATION
-                 ↓
-FINDINGS / EXCEPTIONS / RE-TESTING
-                 ↓
-DOCUMENTED HANDOVER + MONITORING
-                 ↓
-MAINTENANCE + REASSESSMENT
-```
-
----
-
 ## Engineering Depth: Evidence, Control Ownership and Resilience
 
 **ECS does not equate a configuration file with an operating security control.** A defensible security claim requires a traceable relationship between the requirement, the actual system state, the performed test and the responsible decision-maker.
@@ -491,6 +575,14 @@ ECS's separate KHAHP reference demonstrates how demanding a project-specific ass
 
 ECS's verification philosophy separates **a recommended control**, **a configured control**, **a successfully tested control** and **an independently assessed system**. They are not interchangeable claims.
 
+### Practical verification examples
+
+| Environment | Approved activity | Prohibited activity | Persistence and recovery check |
+| --- | --- | --- | --- |
+| **CCTV** | The approved recorder/VMS and administrator can perform their assigned recording and management operations. | Guest or other unapproved identities/network paths cannot access protected camera or recorder functions. | After restart, check recording operation and the same access restrictions; verify the agreed configuration recovery route. |
+| **Windows** | Approved administration and required business applications work after unnecessary sharing and remote access are reduced. | Unapproved users, devices or network paths cannot use the restricted services or administrative functions. | Repeat relevant tests after policy refresh and applicable restarts; confirm effective policy and working rollback/recovery. |
+| **Linux** | Required workloads and authorised administration work after services, sockets and activation paths are reviewed. | Selected unauthorised access and unnecessary service paths are denied at the intended control point. | Repeat access and workload tests after reboot; check relevant logs, effective enforcement and restoration arrangements. |
+
 Depending on the agreed scope, a security-hardening engagement may use the following acceptance checklist:
 
 - [ ] Written asset ownership or authorization and documented assessment boundaries.
@@ -517,7 +609,7 @@ A defensible baseline must be maintainable. ECS considers the consequences of up
 | **Patch and firmware lifecycle** | Evaluate security updates, compatibility impact and required restart procedures |
 | **Change control** | Record changes, approvals, owners and tested rollback paths |
 | **Configuration drift** | Compare important settings against the accepted baseline |
-| **Monitoring** | Keep proportionate logs and escalation procedures without unnecessary sensitive-data collection |
+| **Monitoring** | Verify useful event collection, alerts and escalation ownership while avoiding unnecessary sensitive-data collection |
 | **Backup and restoration** | Protect backup access, test relevant restores and record recovery limitations |
 | **Periodic reassessment** | Review changed threats, newly exposed assets and selected controls after material changes |
 
@@ -527,11 +619,11 @@ Service levels, monitoring coverage, maintenance frequency, backup custody and r
 
 ## Frameworks and Technical Guidance
 
-ECS selects relevant guidance **based on the actual technology and the agreed assessment objective**:
+Applicable **CIS Level 2 and DISA STIG requirements** provide foundations for the agreed platform/version and role. ECS supplements them with role-specific engineering, architecture, testing and recovery measures, recording applicability, exceptions and documented results:
 
 | Reference | Appropriate use |
 |---|---|
-| **CIS Benchmarks** | Platform-specific configuration recommendations where a current applicable benchmark exists |
+| **CIS Benchmarks / applicable Level 2 profiles** | Platform/version-specific configuration requirements selected for the role, dependencies and agreed scope |
 | **DISA STIG / SRG** | Relevant government-oriented technical control objectives where the platform and customer requirements justify their use |
 | **OWASP guidance** | Application, API and secure-web design/testing principles for relevant software components |
 | **Vendor security documentation** | Supported OS, hardware, hypervisor, cloud and appliance configuration requirements |
@@ -559,18 +651,18 @@ The final scope, supported platforms, schedule, acceptance criteria, costs and s
 
 ## What Customers May Receive
 
-The deliverables below are examples; the final selection depends on the written scope and commercial agreement.
+The deliverables below are defined by the agreed scope. The written scope and risk summary identify authorised assets, owners, business dependencies, objectives, exclusions and acceptance criteria. Recommended changes, priorities, compatibility requirements and owner decisions are reviewed before implementation.
 
-| Deliverable | Potential contents |
-|---|---|
-| **Scope and risk summary** | Authorized assets, business dependencies, objectives and exclusions |
-| **Baseline review** | Initial security configuration, supported versions, unnecessary exposures and existing controls |
-| **Hardening plan** | Recommended changes, priorities, compatibility considerations and owner decisions |
-| **Configuration record** | Approved settings and implementation notes appropriate for authorized stakeholders |
-| **Test and verification report** | Performed checks, observed results, remaining findings and evidence references |
-| **Exception and remediation register** | Accepted risks, deferred changes, inapplicability rationales and next actions |
-| **Rollback and recovery guidance** | Relevant backup, restoration and continuity procedures |
-| **Handover / maintenance plan** | Administrator guidance, monitoring ownership and agreed follow-up |
+| Deliverable | Contents according to agreed scope |
+| --- | --- |
+| **Asset and exposure register** | Assets, owners, versions/firmware, interfaces, services, dependencies, required flows and observed exposure. |
+| **Applicable-control mapping and baseline observations** | Relevant rule/profile/version, policy source, existing protections, baseline state and applicability decisions. |
+| **Approved changes and configuration records** | Approved settings, priorities, compatibility decisions, before/after state, implementation records and rollback arrangements. |
+| **Access and segmentation requirements** | Approved identities, devices, privileges, management routes, trust zones and permitted/denied communication paths. |
+| **Positive/negative test evidence** | Reproducible checks, expected and observed allow/deny behaviour, enforcement point, business-function results and linked logs/counters. |
+| **Monitoring and recovery verification** | Event-collection checks, agreed alerts, integrity/drift requirements, relevant persistence tests, backup/restore or rollback results and recovery limitations. |
+| **Exceptions, unsupported capabilities and residual risks** | Accepted deviations, support limitations, deferred remediation, inapplicability reasons, remaining risks and follow-up owners. |
+| **Handover and maintenance/retest guidance** | Configuration/recovery guidance, evidence references, administrator responsibilities, monitoring ownership, maintenance triggers and future retest requirements. |
 
 Implementation cannot be represented as complete before the agreed checks, operational acceptance and customer sign-off. Additional authorized penetration testing may be contracted separately where appropriate.
 
@@ -701,6 +793,8 @@ To discuss a defensive hardening engagement, provide a **high-level, non-sensiti
 | Public ECS resource | Purpose |
 |---|---|
 | [ECS Company Profile](https://github.com/elite-cybersecurity-specialist/company-profile) | Company information, services and professional background |
+| [ECS Company Profile on Blogger](https://elite-cybersecurity-specialist.blogspot.com/2026/10/ecs-company-profile.html) | Existing company-profile post with an overview of ECS services |
+| [Defensive Security Hardening on Blogger](https://elite-cybersecurity-specialist.blogspot.com/2026/10/defensive-security-hardening.html) | Existing dedicated hardening service post |
 | [KHAHP — Hardening Challenge](https://github.com/elite-cybersecurity-specialist/hardening-challenge) | Specific operating-system hardening research and public evidence references |
 | [Penetration Testing](https://github.com/elite-cybersecurity-specialist/penetration-testing) | Authorized security assessment services |
 | [Custom Secure Websites](https://github.com/elite-cybersecurity-specialist/custom-secure-websites) | Security-first website engineering |
@@ -730,7 +824,7 @@ To discuss a defensive hardening engagement, provide a **high-level, non-sensiti
 **X:** [@yuhisern](https://x.com/yuhisern)  
 **Blog:** [ECS Cybersecurity Publications](https://elite-cybersecurity-specialist.blogspot.com/)
 
-<p align="center"><strong>ASSESS · HARDEN · VALIDATE · MONITOR · MAINTAIN</strong></p>
+<p align="center"><strong>DISCOVER → MINIMIZE → RESTRICT → ISOLATE → PROTECT → MONITOR → VERIFY → MAINTAIN</strong></p>
 <p align="center"><strong>HARDEN. TEST. VERIFY. IMPROVE.</strong></p>
 
 ---
