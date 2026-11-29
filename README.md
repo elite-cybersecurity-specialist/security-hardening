@@ -117,6 +117,10 @@ Applicable **CIS Level 2 and DISA STIG requirements** provide foundations, suppl
 
 Before changes begin, agree ownership/authorisation, the business requirements, acceptance criteria, change permissions and appropriate backup/rollback arrangements. Then apply these operations to the scoped assets.
 
+![ECS eight-step defensive hardening: Discover, Minimize, Restrict, Isolate, Protect, Monitor, Verify and Maintain, with engineering focus and outputs.](https://raw.githubusercontent.com/elite-cybersecurity-specialist/company-profile/main/assets/ecs-2026/slides/01-professional-services/01-elite-defence/ecs-eight-step-engineering-method.png)
+
+[Open the full-resolution eight-step engineering graphic](https://raw.githubusercontent.com/elite-cybersecurity-specialist/company-profile/main/assets/ecs-2026/slides/01-professional-services/01-elite-defence/ecs-eight-step-engineering-method.png)
+
 | Operation | Engineering focus | Output |
 | --- | --- | --- |
 | **01 DISCOVER** | Identify assets, services, access paths and dependencies. | Asset and attack-surface register. |
@@ -830,3 +834,4 @@ To discuss a defensive hardening engagement, provide a **high-level, non-sensiti
 ---
 
 <sub>ELITE CYBERSECURITY SPECIALIST · Defensive System Hardening · October 2026 · Public flagship service profile. This repository describes available service categories, architecture patterns, example engineering controls and proposed engagement practices. Illustrative scenarios are not customer case studies. Implementation, testing, acceptance, support and any compliance or certification claim are established only for the actual authorized customer environment.</sub>
+
