@@ -27,7 +27,7 @@
 </p>
 
 > [!IMPORTANT]
-> **HARDEN. TEST. VERIFY. IMPROVE.** ECS treats security hardening as an engineering lifecycle: define what must be protected, strengthen controls without unnecessarily disrupting operations, verify that restrictions work, and maintain an evidence-backed security posture. No product, configuration, benchmark or assessment makes a system invulnerable.
+> **Pentest . Remediate . Harden . Improvise** ECS treats security hardening as an engineering lifecycle: define what must be protected, strengthen controls without unnecessarily disrupting operations, verify that restrictions work, and maintain an evidence-backed security posture. No product, configuration, benchmark or assessment makes a system invulnerable.
 
 <p align="center"><strong>ENGINEERING-LED SECURITY HARDENING · HIGH-SENSITIVITY INFRASTRUCTURE · PRIVACY-CONSCIOUS ARCHITECTURE</strong></p>
 
@@ -745,7 +745,7 @@ The five-stage service lifecycle below is retained. The eight-step engineering o
 | **04 — MONITOR** | Define useful logs, alerts, owners and configuration-drift review | Visibility into changes and important security signals |
 | **05 — MAINTAIN** | Update, reassess, retest changed controls and exercise the recovery process as agreed | Continued service reliability and an accountable maintenance path |
 
-**Supporting principle:** **HARDEN. TEST. VERIFY. IMPROVE.** A hardening action is not considered effective merely because a setting or script ran without errors.
+**Supporting principle:** **Pentest . Remediate . Harden . Improvise** A hardening action is not considered effective merely because a setting or script ran without errors.
 
 ### Illustrative work sequence
 
@@ -1082,7 +1082,7 @@ To discuss a defensive hardening engagement, provide a **high-level, non-sensiti
 **WhatsApp:** [+60 17-279 1717](https://wa.me/60172791717)
 
 > **STRENGTHEN YOUR SYSTEMS. REDUCE RISKS. STAY AHEAD.**  
-> **HARDEN. TEST. VERIFY. IMPROVE.**
+> **Pentest . Remediate . Harden . Improvise**
 
 ---
 
@@ -1131,7 +1131,7 @@ To discuss a defensive hardening engagement, provide a **high-level, non-sensiti
 **Blog:** [ECS Cybersecurity Publications](https://elite-cybersecurity-specialist.blogspot.com/)
 
 <p align="center"><strong>ASSESS · HARDEN · VALIDATE · MONITOR · MAINTAIN</strong></p>
-<p align="center"><strong>HARDEN. TEST. VERIFY. IMPROVE.</strong></p>
+<p align="center"><strong>Pentest . Remediate . Harden . Improvise</strong></p>
 
 ---
 
